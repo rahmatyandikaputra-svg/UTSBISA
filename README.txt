@@ -1,6 +1,11 @@
-MY PIXEL WORLD - UTS WEB 1
+MY PIXEL WORLD — SUPABASE EDITION
 
-File utama: index.html, style.css, script.js.
-Letakkan semua file dalam folder yang sama. Buka index.html di browser atau upload ketiganya ke repository GitHub Pages.
+1. Buka index.html melalui GitHub Pages atau web server (lebih baik HTTPS).
+2. Klik OWNER LOGIN, masukkan email dan password akun Supabase yang kamu buat.
+3. Login pertama kali akan mengunggah file lokal yang ada di browser ini dan menyimpan state ke Supabase.
+4. Pengunjung dapat melihat data dan foto publik tanpa login. Hanya akun pemilik yang diizinkan mengubah data oleh RLS yang sudah disiapkan.
+5. Untuk mengedit dari perangkat lain, login dengan akun pemilik yang sama.
 
-Catatan: versi ini mempertahankan penyimpanan lokal dari website asal (localStorage + IndexedDB). Data/foto/musik yang ditambahkan di satu browser belum otomatis terlihat oleh pengunjung lain. Untuk sinkronisasi lintas perangkat, perlu konfigurasi Supabase project, Storage, database, dan kebijakan akses.
+Konfigurasi Supabase memakai project URL, publishable key, dan bucket File foto yang sudah kamu berikan. Jangan pernah memasukkan service_role key ke file frontend.
+
+Catatan: audio browser mungkin memerlukan klik PLAY setelah halaman dibuka. Untuk memindahkan data lokal dari browser lama, login di browser lama terlebih dahulu agar file diunggah.
